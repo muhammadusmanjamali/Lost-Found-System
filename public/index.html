@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Page title and CSS file -->
+<head>
+<title>Lost & Found System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- Top heading of the page -->
+<body><header>
+<h1>Lost & Found System.</h1>
+<p>Find what matters. Return what belongs.</p>
+</header>
+<main>
+<!-- Left box: form to add or edit an item -->
+<div class="form div">
+<h2>Add New Item</h2>
+<p class="detail line">Enter the details of lost or found item.</p>
+<form id="itemForm">
+ <h3 id="formTitle">Add Item</h3>
+
+<label>Item ID</label>
+ <input name="id" type="number" required placeholder="Enter Unique ID">
+
+<label>Item Name</label>
+<input name="name" type="text" required placeholder="Enter Item Name">
+
+ <label>Description</label>
+<textarea name="description" rows="5" placeholder="Describe your item..."></textarea>
+
+<label>Location</label>
+<input name="location" type="text" required placeholder="Enter Location">
+
+<label>Status</label>
+<select name="status">
+<option>Lost</option>
+<option>Found</option>
+
+</select>
+<button id="saveBtn" type="submit">+ Add Item</button>
+
+<button type="button" id="cancelBtn" class="cancel edit btn" hidden>Cancel Editing</button>
+
+</form></div>
+
+<!-- Right box. search and list of items -->
+<div class="list div">
+ <h2> Search Items</h2>
+<p class="subtitle">Search & manage lost or found items.</p>
+
+<section>
+<form id="searchForm">
+<input id="searchId" type="number" placeholder="Search by Item ID" aria-label="Item ID" required>
+
+<button type="submit">Search</button>
+
+<button type="button" id="allBtn" class="plain">Show All</button>
+</form><hr>
+<h3>Items List</h3>
+<!-- Success and error messages show here -->
+<p id="message" role="status"></p>
+<!-- Item cards are added here by JavaScript -->
+<div id="list"></div>
+
+</section></div></main>
+
+<!-- Bottom of the page -->
+<footer>
+<p>Lost & Found Management System</p>
+<p>@2026, All rights reserved.</p>
+</footer>
+<!-- JavaScript file (loaded at the end, after the page) -->
+<script src="script.js"></script>
+
+</body></html>
